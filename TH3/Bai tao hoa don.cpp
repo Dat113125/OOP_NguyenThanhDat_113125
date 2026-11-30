@@ -155,7 +155,7 @@ void Hoadon::Hienthihoadon(){
 }
 
 void Hoadon::runmenu(){
-	int chon, kt;
+	int chon, kt=0;
 	do{
 		cout<<"1. Khoi tao hoa don"<<endl;
 		cout<<"2. Thoat"<<endl;
@@ -190,15 +190,19 @@ void Hoadon::runmenu(){
 					kh.hienthi();
 					sp->Hienthi();
 					hd.Hienthihoadon();
-				}
-					
+				}	
 				break;
 			case 2:
 				{
 					cout<<"Dang thoat chuong trinh..."<<endl;
-					kt++;
+					kt=1;
 				}
 				break;
+			default:
+				cout<<"Lua chon khong hop le"<<endl;
+				kt=1;
+				break;
+				
 		}
 	}while(kt==0);
 }

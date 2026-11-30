@@ -62,7 +62,7 @@ double SinhVien::layDiem(){
 
 void SinhVien::nhap(){
 	cout<<"Nhap ho ten: "; cin.ignore(); getline(cin, Hoten);
-	cout<<"Nhap ma sinh vien"; cin>>maSV;
+	cout<<"Nhap ma sinh vien: "; cin>>maSV;
 	cout<<"Nhap ngay sinh: "; cin.ignore(); getline(cin, ngaySinh);
 	cout<<"Nhap lop: "; getline(cin, Lop);
 	cout<<"Nhap diem: "; cin>>diem;
@@ -153,7 +153,7 @@ void LichThi::hienthi(){
 }
 
 void LichThi::runmenu(){
-	int chon, kt;
+	int chon, kt=0;
 	do{
 		cout<<"1. Khoi tao lich thi"<<endl;
 		cout<<"2. Thoat"<<endl;
@@ -190,8 +190,12 @@ void LichThi::runmenu(){
 			case 2:
 				{
 					cout<<"Dang thoat chuong trinh..."<<endl;
-					kt++;
+					kt=1;
 				}
+				break;
+			default:
+				cout<<"Lua chon khong hop le"<<endl;
+				kt=1;
 				break;
 		}
 	}while(kt==0);
